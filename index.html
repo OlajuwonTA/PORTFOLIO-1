@@ -1,826 +1,1363 @@
-<!DOCTYPE html>
+<!DOCTYPE html>S
 <html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Tijani Abdulsamad Adekilekun — Portfolio</title>
-  <meta name="description" content="Portfolio — Tijani Abdulsamad Adekilekun: UI/UX Designer, Web Developer, Python Programmer, Data Scientist & Graphic Designer" />
-  <style>
-    /* --------------------
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Tijani Abdulsamad Adekilekun — Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio — Tijani Abdulsamad Adekilekun: UI/UX Designer, Web Developer, Python Programmer, Data Scientist & Graphic Designer"
+    />
+    <style>
+      /* --------------------
        VARIABLES & RESET
        -------------------- */
-    :root{
-      --bg: #f5f9ff;
-      --card: #ffffff;
-      --muted: #6b7280;
-      --blue: #0b6ef6;   /* primary accent */
-      --blue-2: #1272e6;
-      --glass: rgba(255,255,255,0.6);
-      --shadow: 0 8px 24px rgba(16,24,40,0.06);
-      --radius: 12px;
-      --max-w: 1100px;
-    }
-    [data-theme="dark"]{
-      --bg: #0b1220;
-      --card: #071023;
-      --muted: #9aa4b2;
-      --blue: #2a9df4;
-      --glass: rgba(255,255,255,0.03);
-      --shadow: 0 10px 30px rgba(2,6,23,0.6);
-      color-scheme: dark;
-    }
+      :root {
+        --bg: #f5f9ff;
+        --card: #ffffff;
+        --muted: #6b7280;
+        --blue: #0b6ef6; /* primary accent */
+        --blue-2: #1272e6;
+        --glass: rgba(255, 255, 255, 0.6);
+        --shadow: 0 8px 24px rgba(16, 24, 40, 0.06);
+        --radius: 12px;
+        --max-w: 1100px;
+      }
+      [data-theme="dark"] {
+        --bg: #0b1220;
+        --card: #071023;
+        --muted: #9aa4b2;
+        --blue: #2a9df4;
+        --glass: rgba(255, 255, 255, 0.03);
+        --shadow: 0 10px 30px rgba(2, 6, 23, 0.6);
+        color-scheme: dark;
+      }
 
-    *{box-sizing:border-box}
-    html,body{height:100%}
-    body{
-      margin:0;
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
-      background: linear-gradient(180deg,var(--bg), #ffffff);
-      color:#0f1724;
-      -webkit-font-smoothing:antialiased;
-      -moz-osx-font-smoothing:grayscale;
-      line-height:1.45;
-    }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        height: 100%;
+      }
+      body {
+        margin: 0;
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+          Roboto, "Helvetica Neue", Arial;
+        background: linear-gradient(180deg, var(--bg), #ffffff);
+        color: #0f1724;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        line-height: 1.45;
+      }
 
-    a{color:var(--blue); text-decoration:none}
-    a:hover{text-decoration:underline}
+      a {
+        color: var(--blue);
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
 
-    .container{
-      width: min(94%, var(--max-w));
-      margin: 0 auto;
-    }
+      .container {
+        width: min(94%, var(--max-w));
+        margin: 0 auto;
+      }
 
-    /* --------------------
+      /* --------------------
        NAV
        -------------------- */
-    header{
-      position: sticky;
-      top:0;
-      z-index:1000;
-      backdrop-filter: blur(6px);
-      background: linear-gradient(180deg, rgba(255,255,255,0.7), rgba(255,255,255,0.4));
-      border-bottom: 1px solid rgba(16,24,40,0.04);
-    }
-    [data-theme="dark"] header{
-      background: linear-gradient(180deg, rgba(6,10,18,0.6), rgba(6,10,18,0.4));
-      border-bottom: 1px solid rgba(255,255,255,0.03);
-    }
-    nav{
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-      gap:1rem;
-      padding: 14px 0;
-    }
-    .brand{
-      display:flex;
-      align-items:center;
-      gap:12px;
-      font-weight:600;
-      color: #072c5b;
-    }
-    [data-theme="dark"] .brand{color:#cfe9ff}
-    .logo-bubble{
-      width:44px;height:44px;border-radius:10px;
-      display:grid;place-items:center;color:white;
-      font-weight:700;background: linear-gradient(135deg,var(--blue),var(--blue-2));
-      box-shadow: 0 6px 20px rgba(11,110,246,0.18);
-    }
-    .nav-links{display:flex;gap:18px;align-items:center}
-    .nav-links a{color:var(--muted);font-weight:600;padding:8px 10px;border-radius:8px}
-    .nav-links a:hover{background:var(--glass);color:var(--blue)}
-    .cta{
-      background:linear-gradient(90deg,var(--blue),var(--blue-2));
-      color:white;padding:9px 14px;border-radius:10px;font-weight:700;border:none;cursor:pointer;
-      box-shadow: 0 8px 24px rgba(11,110,246,0.14);
-    }
-    .cta:active{transform:translateY(1px)}
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        backdrop-filter: blur(6px);
+        background: linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.7),
+          rgba(255, 255, 255, 0.4)
+        );
+        border-bottom: 1px solid rgba(16, 24, 40, 0.04);
+      }
+      [data-theme="dark"] header {
+        background: linear-gradient(
+          180deg,
+          rgba(6, 10, 18, 0.6),
+          rgba(6, 10, 18, 0.4)
+        );
+        border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+      }
+      nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 14px 0;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font-weight: 600;
+        color: #072c5b;
+      }
+      [data-theme="dark"] .brand {
+        color: #cfe9ff;
+      }
+      .logo-bubble {
+        width: 44px;
+        height: 44px;
+        border-radius: 10px;
+        display: grid;
+        place-items: center;
+        color: white;
+        font-weight: 700;
+        background: linear-gradient(135deg, var(--blue), var(--blue-2));
+        box-shadow: 0 6px 20px rgba(11, 110, 246, 0.18);
+      }
+      .nav-links {
+        display: flex;
+        gap: 18px;
+        align-items: center;
+      }
+      .nav-links a {
+        color: var(--muted);
+        font-weight: 600;
+        padding: 8px 10px;
+        border-radius: 8px;
+      }
+      .nav-links a:hover {
+        background: var(--glass);
+        color: var(--blue);
+      }
+      .cta {
+        background: linear-gradient(90deg, var(--blue), var(--blue-2));
+        color: white;
+        padding: 9px 14px;
+        border-radius: 10px;
+        font-weight: 700;
+        border: none;
+        cursor: pointer;
+        box-shadow: 0 8px 24px rgba(11, 110, 246, 0.14);
+      }
+      .cta:active {
+        transform: translateY(1px);
+      }
 
-    /* --------------------
+      /* --------------------
        HERO
        -------------------- */
-    .hero{
-      padding: 64px 0 36px;
-      display:grid;
-      grid-template-columns: 1fr 420px;
-      gap: 36px;
-      align-items:center;
-    }
-    @media (max-width:900px){
-      .hero{grid-template-columns:1fr; padding:48px 0}
-    }
+      .hero {
+        padding: 64px 0 36px;
+        display: grid;
+        grid-template-columns: 1fr 420px;
+        gap: 36px;
+        align-items: center;
+      }
+      @media (max-width: 900px) {
+        .hero {
+          grid-template-columns: 1fr;
+          padding: 48px 0;
+        }
+      }
 
-    .hero-card{
-      background:var(--card);
-      border-radius: var(--radius);
-      padding:28px;
-      box-shadow: var(--shadow);
-      position:relative;
-      overflow:hidden;
-    }
-    .headline{font-size:14px;color:var(--muted);font-weight:700;letter-spacing:1px;margin:0 0 16px}
-    h1{
-      font-size:28px;margin:0 0 8px;line-height:1.05;
-      color: #03203f;
-    }
-    [data-theme="dark"] h1{color: #e6f5ff}
-    .role-typing{color:var(--blue);font-weight:700}
+      .hero-card {
+        background: var(--card);
+        border-radius: var(--radius);
+        padding: 28px;
+        box-shadow: var(--shadow);
+        position: relative;
+        overflow: hidden;
+      }
+      .headline {
+        font-size: 14px;
+        color: var(--muted);
+        font-weight: 700;
+        letter-spacing: 1px;
+        margin: 0 0 16px;
+      }
+      h1 {
+        font-size: 28px;
+        margin: 0 0 8px;
+        line-height: 1.05;
+        color: #03203f;
+      }
+      [data-theme="dark"] h1 {
+        color: #e6f5ff;
+      }
+      .role-typing {
+        color: var(--blue);
+        font-weight: 700;
+      }
 
-    .hero-desc{color:var(--muted);margin-top:14px;font-size:15px}
-    .hero-actions{display:flex;gap:12px;margin-top:20px;flex-wrap:wrap}
-    .btn-outline{
-      padding:10px 14px;border-radius:10px;border:2px solid var(--blue);
-      background:transparent;color:var(--blue);font-weight:700;cursor:pointer;
-    }
+      .hero-desc {
+        color: var(--muted);
+        margin-top: 14px;
+        font-size: 15px;
+      }
+      .hero-actions {
+        display: flex;
+        gap: 12px;
+        margin-top: 20px;
+        flex-wrap: wrap;
+      }
+      .btn-outline {
+        padding: 10px 14px;
+        border-radius: 10px;
+        border: 2px solid var(--blue);
+        background: transparent;
+        color: var(--blue);
+        font-weight: 700;
+        cursor: pointer;
+      }
 
-    /* quick info card */
-    .quick-info{
-      display:flex;flex-direction:column;gap:12px;
-      border-radius:10px;padding:16px;margin-top:18px;background:linear-gradient(180deg,rgba(11,110,246,0.06),rgba(11,110,246,0.02));
-    }
-    .quick-row{display:flex;justify-content:space-between;align-items:center}
-    .small{font-size:13px;color:var(--muted)}
+      /* quick info card */
+      .quick-info {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        border-radius: 10px;
+        padding: 16px;
+        margin-top: 18px;
+        background: linear-gradient(
+          180deg,
+          rgba(11, 110, 246, 0.06),
+          rgba(11, 110, 246, 0.02)
+        );
+      }
+      .quick-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .small {
+        font-size: 13px;
+        color: var(--muted);
+      }
 
-    /* profile card right column */
-    .profile{
-      background: linear-gradient(180deg, #ffffff, #f8fbff);
-      border-radius:14px;padding:22px;box-shadow:var(--shadow);
-    }
-    [data-theme="dark"] .profile{background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));}
-    .avatar{
-      width:100%;height:220px;background:linear-gradient(135deg,var(--blue),var(--blue-2));border-radius:10px;
-      display:grid;place-items:center;color:white;font-size:28px;font-weight:800;margin-bottom:14px;
-      box-shadow: 0 10px 30px rgba(11,110,246,0.12);
-    }
-    .profile .meta{display:flex;gap:12px;flex-wrap:wrap}
-    .pill{
-      padding:8px 10px;border-radius:999px;background:rgba(11,110,246,0.08);color:var(--blue);font-weight:700;font-size:13px;
-    }
+      /* profile card right column */
+      .profile {
+        background: linear-gradient(180deg, #ffffff, #f8fbff);
+        border-radius: 14px;
+        padding: 22px;
+        box-shadow: var(--shadow);
+      }
+      [data-theme="dark"] .profile {
+        background: linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.02),
+          rgba(255, 255, 255, 0.01)
+        );
+      }
+      .avatar {
+        width: 100%;
+        height: 220px;
+        background: linear-gradient(135deg, var(--blue), var(--blue-2));
+        border-radius: 10px;
+        display: grid;
+        place-items: center;
+        color: white;
+        font-size: 28px;
+        font-weight: 800;
+        margin-bottom: 14px;
+        box-shadow: 0 10px 30px rgba(11, 110, 246, 0.12);
+      }
+      .profile .meta {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .pill {
+        padding: 8px 10px;
+        border-radius: 999px;
+        background: rgba(11, 110, 246, 0.08);
+        color: var(--blue);
+        font-weight: 700;
+        font-size: 13px;
+      }
 
-    /* --------------------
+      /* --------------------
        ABOUT, SKILLS, ARTICLES
        -------------------- */
-    .section{padding:48px 0}
-    .section h2{margin:0 0 10px;font-size:20px;color:#072c5b}
-    .card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:18px}
+      .section {
+        padding: 48px 0;
+      }
+      .section h2 {
+        margin: 0 0 10px;
+        font-size: 20px;
+        color: #072c5b;
+      }
+      .card-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 16px;
+        margin-top: 18px;
+      }
 
-    .about-card{
-      padding:20px;border-radius:12px;background:var(--card);box-shadow:var(--shadow);
-    }
-    .about-par{color:var(--muted);margin-bottom:12px}
-    .mission{font-weight:700;color:#0b3b6f;margin-top:8px}
+      .about-card {
+        padding: 20px;
+        border-radius: 12px;
+        background: var(--card);
+        box-shadow: var(--shadow);
+      }
+      .about-par {
+        color: var(--muted);
+        margin-bottom: 12px;
+      }
+      .mission {
+        font-weight: 700;
+        color: #0b3b6f;
+        margin-top: 8px;
+      }
 
-    .skill-bar{
-      background: linear-gradient(90deg, rgba(11,110,246,0.06), rgba(11,110,246,0.02));
-      border-radius:999px;padding:8px;margin:8px 0;
-    }
-    .skill-fill{
-      height:12px;border-radius:999px;background:linear-gradient(90deg,var(--blue),var(--blue-2));width:0%;
-      transition:width 900ms cubic-bezier(.2,.9,.2,1);
-    }
-    .skill-row{display:flex;justify-content:space-between;align-items:center;font-weight:700;color:#03203f;margin-top:8px}
+      .skill-bar {
+        background: linear-gradient(
+          90deg,
+          rgba(11, 110, 246, 0.06),
+          rgba(11, 110, 246, 0.02)
+        );
+        border-radius: 999px;
+        padding: 8px;
+        margin: 8px 0;
+      }
+      .skill-fill {
+        height: 12px;
+        border-radius: 999px;
+        background: linear-gradient(90deg, var(--blue), var(--blue-2));
+        width: 0%;
+        transition: width 900ms cubic-bezier(0.2, 0.9, 0.2, 1);
+      }
+      .skill-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-weight: 700;
+        color: #03203f;
+        margin-top: 8px;
+      }
 
-    /* --------------------
+      /* --------------------
        PROJECTS
        -------------------- */
-    .projects-grid{
-      display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:18px;
-    }
-    .project-card{
-      background:var(--card);padding:18px;border-radius:12px;box-shadow:var(--shadow);
-      display:flex;flex-direction:column;gap:12px;transition:transform .24s ease, box-shadow .24s ease;
-      overflow:hidden;position:relative;border:1px solid rgba(15,23,36,0.03);
-    }
-    .project-card:hover{transform:translateY(-8px);box-shadow: 0 18px 40px rgba(16,24,40,0.08)}
-    .project-tag{font-size:12px;padding:6px 8px;border-radius:999px;background:rgba(11,110,246,0.06);color:var(--blue);font-weight:700;display:inline-block}
-    .project-title{font-weight:800;margin:0}
-    .project-desc{color:var(--muted);font-size:14px}
-    .project-actions{display:flex;gap:8px;margin-top:auto}
+      .projects-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 18px;
+        margin-top: 18px;
+      }
+      .project-card {
+        background: var(--card);
+        padding: 18px;
+        border-radius: 12px;
+        box-shadow: var(--shadow);
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        transition: transform 0.24s ease, box-shadow 0.24s ease;
+        overflow: hidden;
+        position: relative;
+        border: 1px solid rgba(15, 23, 36, 0.03);
+      }
+      .project-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 18px 40px rgba(16, 24, 40, 0.08);
+      }
+      .project-tag {
+        font-size: 12px;
+        padding: 6px 8px;
+        border-radius: 999px;
+        background: rgba(11, 110, 246, 0.06);
+        color: var(--blue);
+        font-weight: 700;
+        display: inline-block;
+      }
+      .project-title {
+        font-weight: 800;
+        margin: 0;
+      }
+      .project-desc {
+        color: var(--muted);
+        font-size: 14px;
+      }
+      .project-actions {
+        display: flex;
+        gap: 8px;
+        margin-top: auto;
+      }
 
-    .project-actions a{padding:8px 12px;border-radius:8px;font-weight:700;border:none;background:rgba(11,110,246,0.1);color:var(--blue);text-decoration:none}
+      .project-actions a {
+        padding: 8px 12px;
+        border-radius: 8px;
+        font-weight: 700;
+        border: none;
+        background: rgba(11, 110, 246, 0.1);
+        color: var(--blue);
+        text-decoration: none;
+      }
 
-    /* filters */
-    .filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px}
-    .filter-btn{padding:8px 12px;border-radius:10px;background:transparent;border:1px solid rgba(11,110,246,0.08);cursor:pointer;font-weight:700}
-    .filter-btn.active{background:linear-gradient(90deg,var(--blue),var(--blue-2));color:white;border:none}
+      /* filters */
+      .filters {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin-bottom: 10px;
+      }
+      .filter-btn {
+        padding: 8px 12px;
+        border-radius: 10px;
+        background: transparent;
+        border: 1px solid rgba(11, 110, 246, 0.08);
+        cursor: pointer;
+        font-weight: 700;
+      }
+      .filter-btn.active {
+        background: linear-gradient(90deg, var(--blue), var(--blue-2));
+        color: white;
+        border: none;
+      }
 
-    /* --------------------
+      /* --------------------
        TESTIMONIALS
        -------------------- */
-    .testimonials{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:18px}
-    .test-card{padding:18px;border-radius:12px;background:var(--card);box-shadow:var(--shadow)}
-    .quote{font-weight:700;color:#072c5b;margin-bottom:8px}
-    .author{color:var(--muted);font-size:13px}
+      .testimonials {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 16px;
+        margin-top: 18px;
+      }
+      .test-card {
+        padding: 18px;
+        border-radius: 12px;
+        background: var(--card);
+        box-shadow: var(--shadow);
+      }
+      .quote {
+        font-weight: 700;
+        color: #072c5b;
+        margin-bottom: 8px;
+      }
+      .author {
+        color: var(--muted);
+        font-size: 13px;
+      }
 
-    /* --------------------
+      /* --------------------
        CONTACT
        -------------------- */
-    .contact-wrap{display:grid;grid-template-columns:1fr 380px;gap:18px}
-    @media (max-width:900px){ .contact-wrap{grid-template-columns:1fr} }
-    .contact-form{background:var(--card);padding:18px;border-radius:12px;box-shadow:var(--shadow)}
-    .form-row{display:flex;gap:10px}
-    .form-row input, textarea, input[type="text"], input[type="email"]{
-      width:100%;padding:10px;border-radius:8px;border:1px solid rgba(9,12,20,0.06);font-size:14px;
-    }
-    textarea{min-height:120px;resize:vertical}
-    .submit-btn{
-      margin-top:10px;padding:10px 14px;border-radius:10px;border:none;background:linear-gradient(90deg,var(--blue),var(--blue-2));color:white;font-weight:800;cursor:pointer;
-    }
+      .contact-wrap {
+        display: grid;
+        grid-template-columns: 1fr 380px;
+        gap: 18px;
+      }
+      @media (max-width: 900px) {
+        .contact-wrap {
+          grid-template-columns: 1fr;
+        }
+      }
+      .contact-form {
+        background: var(--card);
+        padding: 18px;
+        border-radius: 12px;
+        box-shadow: var(--shadow);
+      }
+      .form-row {
+        display: flex;
+        gap: 10px;
+      }
+      .form-row input,
+      textarea,
+      input[type="text"],
+      input[type="email"] {
+        width: 100%;
+        padding: 10px;
+        border-radius: 8px;
+        border: 1px solid rgba(9, 12, 20, 0.06);
+        font-size: 14px;
+      }
+      textarea {
+        min-height: 120px;
+        resize: vertical;
+      }
+      .submit-btn {
+        margin-top: 10px;
+        padding: 10px 14px;
+        border-radius: 10px;
+        border: none;
+        background: linear-gradient(90deg, var(--blue), var(--blue-2));
+        color: white;
+        font-weight: 800;
+        cursor: pointer;
+      }
 
-    /* --------------------
+      /* --------------------
        FOOTER & UTILS
        -------------------- */
-    footer{padding:28px 0;margin-top:32px;background:linear-gradient(180deg,rgba(11,110,246,0.04),transparent);border-top:1px solid rgba(11,110,246,0.04)}
-    .footer-inner{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-    .muted{color:var(--muted)}
+      footer {
+        padding: 28px 0;
+        margin-top: 32px;
+        background: linear-gradient(
+          180deg,
+          rgba(11, 110, 246, 0.04),
+          transparent
+        );
+        border-top: 1px solid rgba(11, 110, 246, 0.04);
+      }
+      .footer-inner {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .muted {
+        color: var(--muted);
+      }
 
-    .back-to-top{
-      position:fixed;right:18px;bottom:18px;width:52px;height:52px;border-radius:12px;background:linear-gradient(135deg,var(--blue),var(--blue-2));display:grid;place-items:center;color:white;cursor:pointer;
-      box-shadow: 0 18px 40px rgba(11,110,246,0.18);z-index:999;
-      transform:translateY(30px);opacity:0;transition:opacity .28s, transform .28s;
-    }
-    .back-to-top.show{opacity:1;transform:translateY(0)}
+      .back-to-top {
+        position: fixed;
+        right: 18px;
+        bottom: 18px;
+        width: 52px;
+        height: 52px;
+        border-radius: 12px;
+        background: linear-gradient(135deg, var(--blue), var(--blue-2));
+        display: grid;
+        place-items: center;
+        color: white;
+        cursor: pointer;
+        box-shadow: 0 18px 40px rgba(11, 110, 246, 0.18);
+        z-index: 999;
+        transform: translateY(30px);
+        opacity: 0;
+        transition: opacity 0.28s, transform 0.28s;
+      }
+      .back-to-top.show {
+        opacity: 1;
+        transform: translateY(0);
+      }
 
-/* small screens tweaks */
-@media (max-width:640px){
-  h1{font-size:22px}
-  .nav-links{display:none}
-  .brand{gap:8px}
-}
-  </style>
-</head>
-<body>
-
-  <!-- THEME ATTR (JS will toggle) -->
-  <div id="app" data-theme="light">
-
-    <header>
-      <div class="container">
-        <nav>
-          <div class="brand">
-            <div class="logo-bubble">TA</div>
-            <div>
-              <div style="font-size:14px">TIJANI ABDULSAMAD</div>
-              <div style="font-size:11px;color:var(--muted)">Portfolio</div>
+      /* small screens tweaks */
+      @media (max-width: 640px) {
+        h1 {
+          font-size: 22px;
+        }
+        .nav-links {
+          display: none;
+        }
+        .brand {
+          gap: 8px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- THEME ATTR (JS will toggle) -->
+    <div id="app" data-theme="light">
+      <header>
+        <div class="container">
+          <nav>
+            <div class="brand">
+              <div class="logo-bubble">TA</div>
+              <div>
+                <div style="font-size: 14px">TIJANI ABDULSAMAD</div>
+                <div style="font-size: 11px; color: var(--muted)">
+                  Portfolio
+                </div>
+              </div>
             </div>
-          </div>
 
-          <div class="nav-links">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#projects">Projects</a>
-            <a href="#articles">Articles</a>
-            <a href="#contact">Contact</a>
-            <button class="cta" id="downloadBtn">Download CV</button>
-            <button class="btn-outline" id="themeToggle">Dark</button>
-          </div>
-        </nav>
-      </div>
-    </header>
-
-    <!-- HERO -->
-    <main class="container">
-      <section id="home" class="hero">
-        <div class="hero-card">
-          <div class="headline">WELCOME</div>
-          <h1>TIJANI ABDULSAMAD ADEKILEKUN</h1>
-          <div style="font-size:18px;margin-bottom:6px;">
-            <span class="role-typing" id="typed"></span>
-          </div>
-          <p class="hero-desc">
-            I build delightful, usable, and data-driven digital experiences — combining UI/UX, front-end development,
-            Python programming, and data science to solve real problems. I design user journeys, write clean code,
-            and use data to measure and improve outcomes.
-          </p>
-
-          <div class="hero-actions">
-            <a class="cta" href="#projects">See My Work</a>
-            <button class="btn-outline" id="contactQuick">Contact Me</button>
-          </div>
-
-          <div class="quick-info" aria-hidden="false">
-            <div class="quick-row">
-              <div class="small">Role</div>
-              <div class="small"><strong>UI/UX Designer • Web Developer • Python • Data Science</strong></div>
+            <div class="nav-links">
+              <a href="#home">Home</a>
+              <a href="#about">About</a>
+              <a href="#projects">Projects</a>
+              <a href="#articles">Articles</a>
+              <a href="#contact">Contact</a>
+              <button class="cta" id="downloadBtn">Download CV</button>
+              <button class="btn-outline" id="themeToggle">Dark</button>
             </div>
-            <div class="quick-row">
-              <div class="small">Location</div>
-              <div class="small">Nigeria</div>
-            </div>
-            <div class="quick-row">
-              <div class="small">Email</div>
-              <div class="small"><a href="mailto:tabdulsamad123@gmail.com">tabdulsamad123@gmail.com</a></div>
-            </div>
-          </div>
+          </nav>
         </div>
+      </header>
 
-        <aside class="profile">
-          <div class="avatar">TA</div>
-          <div style="font-weight:800;font-size:18px">Tijani Abdulsamad Adekilekun</div>
-          <div class="muted" style="font-size:13px;margin-bottom:10px">UI/UX Designer • Web Developer • Python Programmer • Data Scientist • Graphic Designer</div>
-
-          <div class="meta">
-            <div class="pill">Nigeria</div>
-            <div class="pill">tabdulsamad123@gmail.com</div>
-            <div class="pill">+2349138712508</div>
-          </div>
-
-          <div style="margin-top:16px">
-            <div style="font-size:13px;color:var(--muted)">GitHub</div>
-            <a href="https://github.com/OlajuwonTA" target="_blank" class="project-link">github.com/OlajuwonTA</a>
-          </div>
-        </aside>
-      </section>
-
-      <!-- ABOUT -->
-      <section id="about" class="section">
-        <h2>About Me</h2>
-        <div class="card-grid">
-          <div class="about-card">
-            <p class="about-par">
-              I’m a UI/UX Designer, Web Developer, Python Programmer, Data Scientist, and Graphic Designer, passionate about creating visually appealing, user-friendly, and data-driven solutions that make an impact.
+      <!-- HERO -->
+      <main class="container">
+        <section id="home" class="hero">
+          <div class="hero-card">
+            <div class="headline">WELCOME</div>
+            <h1>TIJANI ABDULSAMAD ADEKILEKUN</h1>
+            <div style="font-size: 18px; margin-bottom: 6px">
+              <span class="role-typing" id="typed"></span>
+            </div>
+            <p class="hero-desc">
+              I build delightful, usable, and data-driven digital experiences —
+              combining UI/UX, front-end development, Python programming, and
+              data science to solve real problems. I design user journeys, write
+              clean code, and use data to measure and improve outcomes.
             </p>
 
-            <p class="about-par">
-              I combine design thinking with analytical approaches: I research, prototype, iterate, then measure using data.
-              My projects focus on clarity, accessibility, and measurable outcomes — from cleaner interfaces to data-driven dashboards.
-            </p>
+            <div class="hero-actions">
+              <a class="cta" href="#projects">See My Work</a>
+              <button class="btn-outline" id="contactQuick">Contact Me</button>
+            </div>
 
-            <p class="mission">
-              Mission: Build practical digital products that are usable, accessible, and backed by real data.
-            </p>
-
-          </div>
-
-          <div class="about-card">
-            <h3 style="margin-top:0">What I do</h3>
-            <div style="margin-top:10px">
-              <strong>UI / UX Design</strong>
-              <p class="muted">User research, prototypes, wireframes and high-fidelity designs focused on clarity & usability.</p>
-
-              <strong>Web Development</strong>
-              <p class="muted">Responsive HTML/CSS, interactive JavaScript features and progressive enhancement.</p>
-
-              <strong>Python & Data Science</strong>
-              <p class="muted">Data cleaning, analysis, visualisation, model prototyping, and communicating insights to stakeholders.</p>
-
-              <strong>Graphic Design</strong>
-              <p class="muted">Design assets for web & mobile: logos, banners, and marketing visuals.</p>
+            <div class="quick-info" aria-hidden="false">
+              <div class="quick-row">
+                <div class="small">Role</div>
+                <div class="small">
+                  <strong
+                    >UI/UX Designer • Web Developer • Python • Data
+                    Science</strong
+                  >
+                </div>
+              </div>
+              <div class="quick-row">
+                <div class="small">Location</div>
+                <div class="small">Nigeria</div>
+              </div>
+              <div class="quick-row">
+                <div class="small">Email</div>
+                <div class="small">
+                  <a href="mailto:tabdulsamad123@gmail.com"
+                    >tabdulsamad123@gmail.com</a
+                  >
+                </div>
+              </div>
             </div>
           </div>
 
-          <div class="about-card">
-            <h3>Skills</h3>
-            <div style="margin-top:8px">
-              <div class="skill-row"><span>UI / UX Design</span><span>90%</span></div>
-              <div class="skill-bar"><div class="skill-fill" data-fill="90%"></div></div>
-
-              <div class="skill-row"><span>HTML & CSS</span><span>95%</span></div>
-              <div class="skill-bar"><div class="skill-fill" data-fill="95%"></div></div>
-
-              <div class="skill-row"><span>JavaScript</span><span>85%</span></div>
-              <div class="skill-bar"><div class="skill-fill" data-fill="85%"></div></div>
-
-              <div class="skill-row"><span>Python</span><span>88%</span></div>
-              <div class="skill-bar"><div class="skill-fill" data-fill="88%"></div></div>
-
-              <div class="skill-row"><span>Data Science</span><span>80%</span></div>
-              <div class="skill-bar"><div class="skill-fill" data-fill="80%"></div></div>
-
-              <div class="skill-row"><span>Graphic Design</span><span>75%</span></div>
-              <div class="skill-bar"><div class="skill-fill" data-fill="75%"></div></div>
+          <aside class="profile">
+            <div class="avatar">TA</div>
+            <div style="font-weight: 800; font-size: 18px">
+              Tijani Abdulsamad Adekilekun
             </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- PROJECTS -->
-      <section id="projects" class="section">
-        <h2>Projects — Live demos & code</h2>
-
-        <p class="muted">Click a project to open it in a new tab. Each project includes the code and live demo on GitHub Pages.</p>
-
-        <div style="margin-top:14px" class="filters">
-          <button class="filter-btn active" data-filter="all">All</button>
-          <button class="filter-btn" data-filter="ui">UI / UX</button>
-          <button class="filter-btn" data-filter="web">Web Dev</button>
-          <button class="filter-btn" data-filter="data">Data</button>
-        </div>
-
-        <div class="projects-grid">
-          <!-- 1 -->
-          <article class="project-card" data-tags="web ui">
-            <div class="project-tag">Website</div>
-            <h3 class="project-title">Al-Majeed Hospital – Final Project</h3>
-            <p class="project-desc">A responsive hospital landing page with modern layout, service sections and contact form — built with HTML & CSS.</p>
-            <div class="project-actions">
-              <a href="https://olajuwonta.github.io/AL-MAJEED-FINAL-PROJECT/" target="_blank">Open</a>
-              <a href="https://github.com/OlajuwonTA/AL-MAJEED-FINAL-PROJECT" target="_blank">Code</a>
-            </div>
-          </article>
-
-          <!-- 2 -->
-          <article class="project-card" data-tags="web data">
-            <div class="project-tag">Shop App</div>
-            <h3 class="project-title">Product List with Cart</h3>
-            <p class="project-desc">An interactive JS product list with client-side cart and dynamic UI updates. Good demonstration of DOM manipulation and state.</p>
-            <div class="project-actions">
-              <a href="https://olajuwonta.github.io/product-list-with-cart-main/" target="_blank">Open</a>
-              <a href="https://github.com/OlajuwonTA/product-list-with-cart-main" target="_blank">Code</a>
-            </div>
-          </article>
-
-          <!-- 3 -->
-          <article class="project-card" data-tags="web ui">
-            <div class="project-tag">Landing</div>
-            <h3 class="project-title">Links Profile</h3>
-            <p class="project-desc">A neat links/profile page for sharing social links and portfolio resources — simple, fast, and responsive.</p>
-            <div class="project-actions">
-              <a href="https://olajuwonta.github.io/Links-Profile/" target="_blank">Open</a>
-              <a href="https://github.com/OlajuwonTA/Links-Profile" target="_blank">Code</a>
-            </div>
-          </article>
-
-          <!-- 4 -->
-          <article class="project-card" data-tags="web ui">
-            <div class="project-tag">Clone</div>
-            <h3 class="project-title">Coursera-like Course Landing</h3>
-            <p class="project-desc">A UI reproduction of a course platform landing page — shows layout, cards, and responsive grid skills.</p>
-            <div class="project-actions">
-              <a href="https://olajuwonta.github.io/cousera/" target="_blank">Open</a>
-              <a href="https://github.com/OlajuwonTA/cousera" target="_blank">Code</a>
-            </div>
-          </article>
-
-          <!-- 5 -->
-          <article class="project-card" data-tags="ui web">
-            <div class="project-tag">Component</div>
-            <h3 class="project-title">Four Card Feature Section</h3>
-            <p class="project-desc">A clean feature component demo — shows use of cards, icons, and spacing for marketing sections.</p>
-            <div class="project-actions">
-              <a href="https://olajuwonta.github.io/four-card-feature-section-master/" target="_blank">Open</a>
-              <a href="https://github.com/OlajuwonTA/four-card-feature-section-master" target="_blank">Code</a>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <!-- ARTICLES / EDUCATION -->
-      <section id="articles" class="section">
-        <h2>Short Notes — What I know & teach</h2>
-
-        <div class="card-grid">
-          <div class="about-card">
-            <h3>What is Data Science?</h3>
-            <p class="about-par">
-              Data Science is the process of extracting insight and value from data. It combines programming (often Python),
-              statistics, and domain knowledge to clean data, find patterns, build models, and present results so decisions can be made.
-              Common tasks: data cleaning, exploratory analysis, visualization, and predictive modeling.
-            </p>
-            <p class="muted">Tools I use: Python (pandas, numpy, matplotlib), Jupyter, and basic ML libraries for prototyping.</p>
-          </div>
-
-          <div class="about-card">
-            <h3>The Power of JavaScript</h3>
-            <p class="about-par">
-              JavaScript makes websites interactive. With JS you can change content, listen to user input, make animations, and call server APIs.
-              For modern apps it’s essential: frameworks (React, Vue) or plain JS for smaller projects.
-            </p>
-            <p class="muted">I build interactive components, forms, and client-side logic with vanilla JS and progressive enhancement.</p>
-          </div>
-
-          <div class="about-card">
-            <h3>HTML & CSS — The building blocks</h3>
-            <p class="about-par">
-              HTML structures content and CSS styles it. Accessibility and responsive design are priorities: semantic tags, flex/grid, and mobile-first breakpoints.
-              Clean markup and consistent typography create trust and clarity.
-            </p>
-            <p class="muted">I write accessible HTML and modern CSS using variables, rounded corners, and well-defined spacing systems.</p>
-          </div>
-        </div>
-      </section>
-
-      <!-- TESTIMONIALS -->
-      <section id="testimonials" class="section">
-        <h2>Testimonials</h2>
-        <div class="testimonials">
-          <div class="test-card">
-            <div class="quote">“Tijani delivered a clean, usable design and implemented it quickly. The outcome improved our team's workflow.”</div>
-            <div class="author">— Project Mentor, 4IR Program</div>
-          </div>
-          <div class="test-card">
-            <div class="quote">“Great attention to detail and very responsive to feedback. Strong front-end skills and clear communication.”</div>
-            <div class="author">— Team Lead</div>
-          </div>
-          <div class="test-card">
-            <div class="quote">“Solid data insights and clear visualizations — very helpful for decision-making.”</div>
-            <div class="author">— Data Analyst (demo)</div>
-          </div>
-        </div>
-      </section>
-
-      <!-- CONTACT -->
-      <section id="contact" class="section">
-        <h2>Contact Me</h2>
-        <div class="contact-wrap">
-          <form id="contactForm" class="contact-form" novalidate>
-            <div style="font-weight:800">Send me a message</div>
-            <p class="muted" style="margin-top:6px">I usually reply within 24–48 hours. Provide details about your project or request.</p>
-
-            <div class="form-row" style="margin-top:12px">
-              <input type="text" id="name" placeholder="Your name" required>
-            </div>
-            <div class="form-row" style="margin-top:8px">
-              <input type="email" id="email" placeholder="Your email" required>
-            </div>
-            <div style="margin-top:8px">
-              <textarea id="message" placeholder="Your message — project details, timeline, or questions" required></textarea>
+            <div class="muted" style="font-size: 13px; margin-bottom: 10px">
+              UI/UX Designer • Web Developer • Python Programmer • Data
+              Scientist • Graphic Designer
             </div>
 
-            <button class="submit-btn" type="submit">Send Message</button>
-          </form>
-
-          <aside class="profile" style="padding:18px;">
-            <div style="font-weight:800">Get in touch</div>
-            <p class="muted" style="margin-top:8px">Feel free to email me or call directly. Links to GitHub are below.</p>
-
-            <div style="margin-top:12px">
-              <div class="small">Email</div>
-              <div><a href="mailto:tabdulsamad123@gmail.com">tabdulsamad123@gmail.com</a></div>
+            <div class="meta">
+              <div class="pill">Nigeria</div>
+              <div class="pill">tabdulsamad123@gmail.com</div>
+              <div class="pill">+2349138712508</div>
             </div>
 
-            <div style="margin-top:12px">
-              <div class="small">Phone</div>
-              <div><a href="tel:+2349138712508">+234 913 871 2508</a></div>
-            </div>
-
-            <div style="margin-top:12px">
-              <div class="small">GitHub</div>
-              <div><a href="https://github.com/OlajuwonTA" target="_blank">OlajuwonTA</a></div>
-            </div>
-
-            <div style="margin-top:18px">
-              <strong>Available for:</strong>
-              <p class="muted">Internships • Freelance projects • Collaborations • Presentations</p>
+            <div style="margin-top: 16px">
+              <div style="font-size: 13px; color: var(--muted)">GitHub</div>
+              <a
+                href="https://github.com/OlajuwonTA"
+                target="_blank"
+                class="project-link"
+                >github.com/OlajuwonTA</a
+              >
             </div>
           </aside>
-        </div>
-      </section>
+        </section>
 
-      <!-- FOOTER -->
-      <footer>
-        <div class="container footer-inner">
-          <div>&copy; <strong>TIJANI ABDULSAMAD ADEKILEKUN</strong> · 2025 · All rights reserved.</div>
-          <div class="muted">Built with HTML • CSS • JavaScript • ❤️</div>
-        </div>
-      </footer>
-    </main>
+        <!-- ABOUT -->
+        <section id="about" class="section">
+          <h2>About Me</h2>
+          <div class="card-grid">
+            <div class="about-card">
+              <p class="about-par">
+                I’m a UI/UX Designer, Web Developer, Python Programmer, Data
+                Scientist, and Graphic Designer, passionate about creating
+                visually appealing, user-friendly, and data-driven solutions
+                that make an impact.
+              </p>
 
-    <div class="back-to-top" id="backToTop" title="Back to top" aria-hidden="true">↑</div>
+              <p class="about-par">
+                I combine design thinking with analytical approaches: I
+                research, prototype, iterate, then measure using data. My
+                projects focus on clarity, accessibility, and measurable
+                outcomes — from cleaner interfaces to data-driven dashboards.
+              </p>
 
-    <!-- Simple modal for contact success -->
-    <div id="modal" style="display:none;position:fixed;inset:0;z-index:2000;align-items:center;justify-content:center;">
-      <div style="background:rgba(2,6,23,0.6);position:absolute;inset:0"></div>
-      <div style="position:relative;background:var(--card);padding:22px;border-radius:12px;max-width:420px;width:90%;box-shadow:var(--shadow)">
-        <div style="font-weight:800;font-size:18px">Message sent</div>
-        <p class="muted">Thanks! I got your message — I will reply to <span id="modalEmail"></span> within 48 hours.</p>
-        <div style="text-align:right;margin-top:10px">
-          <button id="closeModal" class="btn-outline">Close</button>
+              <p class="mission">
+                Mission: Build practical digital products that are usable,
+                accessible, and backed by real data.
+              </p>
+            </div>
+
+            <div class="about-card">
+              <h3 style="margin-top: 0">What I do</h3>
+              <div style="margin-top: 10px">
+                <strong>UI / UX Design</strong>
+                <p class="muted">
+                  User research, prototypes, wireframes and high-fidelity
+                  designs focused on clarity & usability.
+                </p>
+
+                <strong>Web Development</strong>
+                <p class="muted">
+                  Responsive HTML/CSS, interactive JavaScript features and
+                  progressive enhancement.
+                </p>
+
+                <strong>Python & Data Science</strong>
+                <p class="muted">
+                  Data cleaning, analysis, visualisation, model prototyping, and
+                  communicating insights to stakeholders.
+                </p>
+
+                <strong>Graphic Design</strong>
+                <p class="muted">
+                  Design assets for web & mobile: logos, banners, and marketing
+                  visuals.
+                </p>
+              </div>
+            </div>
+
+            <div class="about-card">
+              <h3>Skills</h3>
+              <div style="margin-top: 8px">
+                <div class="skill-row">
+                  <span>UI / UX Design</span><span>90%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-fill" data-fill="90%"></div>
+                </div>
+
+                <div class="skill-row">
+                  <span>HTML & CSS</span><span>95%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-fill" data-fill="95%"></div>
+                </div>
+
+                <div class="skill-row">
+                  <span>JavaScript</span><span>85%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-fill" data-fill="85%"></div>
+                </div>
+
+                <div class="skill-row"><span>Python</span><span>88%</span></div>
+                <div class="skill-bar">
+                  <div class="skill-fill" data-fill="88%"></div>
+                </div>
+
+                <div class="skill-row">
+                  <span>Data Science</span><span>80%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-fill" data-fill="80%"></div>
+                </div>
+
+                <div class="skill-row">
+                  <span>Graphic Design</span><span>75%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-fill" data-fill="75%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects" class="section">
+          <h2>Projects — Live demos & code</h2>
+
+          <p class="muted">
+            Click a project to open it in a new tab. Each project includes the
+            code and live demo on GitHub Pages.
+          </p>
+
+          <div style="margin-top: 14px" class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="ui">UI / UX</button>
+            <button class="filter-btn" data-filter="web">Web Dev</button>
+            <button class="filter-btn" data-filter="data">Data</button>
+          </div>
+
+          <div class="projects-grid">
+            <!-- 1 -->
+            <article class="project-card" data-tags="web ui">
+              <div class="project-tag">Website</div>
+              <h3 class="project-title">Al-Majeed Hospital – Final Project</h3>
+              <p class="project-desc">
+                A responsive hospital landing page with modern layout, service
+                sections and contact form — built with HTML & CSS.
+              </p>
+              <div class="project-actions">
+                <a
+                  href="https://olajuwonta.github.io/Al-majeed/"
+                  target="_blank"
+                  >Open</a
+                >
+                <a
+                  href="https://github.com/OlajuwonTA/Al-majeed"
+                  target="_blank"
+                  >Code</a
+                >
+              </div>
+            </article>
+
+            <!-- 2 -->
+            <article class="project-card" data-tags="web data">
+              <div class="project-tag">Shop App</div>
+              <h3 class="project-title">Product List with Cart</h3>
+              <p class="project-desc">
+                An interactive JS product list with client-side cart and dynamic
+                UI updates. Good demonstration of DOM manipulation and state.
+              </p>
+              <div class="project-actions">
+                <a
+                  href="https://olajuwonta.github.io/product-list-with-cart-main/"
+                  target="_blank"
+                  >Open</a
+                >
+                <a
+                  href="https://github.com/OlajuwonTA/product-list-with-cart-main"
+                  target="_blank"
+                  >Code</a
+                >
+              </div>
+            </article>
+
+            <!-- 3 -->
+            <article class="project-card" data-tags="web ui">
+              <div class="project-tag">Landing</div>
+              <h3 class="project-title">Links Profile</h3>
+              <p class="project-desc">
+                A neat links/profile page for sharing social links and portfolio
+                resources — simple, fast, and responsive.
+              </p>
+              <div class="project-actions">
+                <a
+                  href="https://olajuwonta.github.io/Links-Profile/"
+                  target="_blank"
+                  >Open</a
+                >
+                <a
+                  href="https://github.com/OlajuwonTA/Links-Profile"
+                  target="_blank"
+                  >Code</a
+                >
+              </div>
+            </article>
+
+            <!-- 4 -->
+            <article class="project-card" data-tags="web ui">
+              <div class="project-tag">Clone</div>
+              <h3 class="project-title">Coursera-like Course Landing</h3>
+              <p class="project-desc">
+                A UI reproduction of a course platform landing page — shows
+                layout, cards, and responsive grid skills.
+              </p>
+              <div class="project-actions">
+                <a href="https://olajuwonta.github.io/cousera/" target="_blank"
+                  >Open</a
+                >
+                <a href="https://github.com/OlajuwonTA/cousera" target="_blank"
+                  >Code</a
+                >
+              </div>
+            </article>
+
+            <!-- 5 -->
+            <article class="project-card" data-tags="ui web">
+              <div class="project-tag">Component</div>
+              <h3 class="project-title">Four Card Feature Section</h3>
+              <p class="project-desc">
+                A clean feature component demo — shows use of cards, icons, and
+                spacing for marketing sections.
+              </p>
+              <div class="project-actions">
+                <a
+                  href="https://olajuwonta.github.io/four-card-feature-section-master/"
+                  target="_blank"
+                  >Open</a
+                >
+                <a
+                  href="https://github.com/OlajuwonTA/four-card-feature-section-master"
+                  target="_blank"
+                  >Code</a
+                >
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ARTICLES / EDUCATION -->
+        <section id="articles" class="section">
+          <h2>Short Notes — What I know & teach</h2>
+
+          <div class="card-grid">
+            <div class="about-card">
+              <h3>What is Data Science?</h3>
+              <p class="about-par">
+                Data Science is the process of extracting insight and value from
+                data. It combines programming (often Python), statistics, and
+                domain knowledge to clean data, find patterns, build models, and
+                present results so decisions can be made. Common tasks: data
+                cleaning, exploratory analysis, visualization, and predictive
+                modeling.
+              </p>
+              <p class="muted">
+                Tools I use: Python (pandas, numpy, matplotlib), Jupyter, and
+                basic ML libraries for prototyping.
+              </p>
+            </div>
+
+            <div class="about-card">
+              <h3>The Power of JavaScript</h3>
+              <p class="about-par">
+                JavaScript makes websites interactive. With JS you can change
+                content, listen to user input, make animations, and call server
+                APIs. For modern apps it’s essential: frameworks (React, Vue) or
+                plain JS for smaller projects.
+              </p>
+              <p class="muted">
+                I build interactive components, forms, and client-side logic
+                with vanilla JS and progressive enhancement.
+              </p>
+            </div>
+
+            <div class="about-card">
+              <h3>HTML & CSS — The building blocks</h3>
+              <p class="about-par">
+                HTML structures content and CSS styles it. Accessibility and
+                responsive design are priorities: semantic tags, flex/grid, and
+                mobile-first breakpoints. Clean markup and consistent typography
+                create trust and clarity.
+              </p>
+              <p class="muted">
+                I write accessible HTML and modern CSS using variables, rounded
+                corners, and well-defined spacing systems.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- TESTIMONIALS -->
+        <section id="testimonials" class="section">
+          <h2>Testimonials</h2>
+          <div class="testimonials">
+            <div class="test-card">
+              <div class="quote">
+                “Tijani delivered a clean, usable design and implemented it
+                quickly. The outcome improved our team's workflow.”
+              </div>
+              <div class="author">— Project Mentor, 4IR Program</div>
+            </div>
+            <div class="test-card">
+              <div class="quote">
+                “Great attention to detail and very responsive to feedback.
+                Strong front-end skills and clear communication.”
+              </div>
+              <div class="author">— Team Lead</div>
+            </div>
+            <div class="test-card">
+              <div class="quote">
+                “Solid data insights and clear visualizations — very helpful for
+                decision-making.”
+              </div>
+              <div class="author">— Data Analyst (demo)</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="section">
+          <h2>Contact Me</h2>
+          <div class="contact-wrap">
+            <form id="contactForm" class="contact-form" novalidate>
+              <div style="font-weight: 800">Send me a message</div>
+              <p class="muted" style="margin-top: 6px">
+                I usually reply within 24–48 hours. Provide details about your
+                project or request.
+              </p>
+
+              <div class="form-row" style="margin-top: 12px">
+                <input type="text" id="name" placeholder="Your name" required />
+              </div>
+              <div class="form-row" style="margin-top: 8px">
+                <input
+                  type="email"
+                  id="email"
+                  placeholder="Your email"
+                  required
+                />
+              </div>
+              <div style="margin-top: 8px">
+                <textarea
+                  id="message"
+                  placeholder="Your message — project details, timeline, or questions"
+                  required
+                ></textarea>
+              </div>
+
+              <button class="submit-btn" type="submit">Send Message</button>
+            </form>
+
+            <aside class="profile" style="padding: 18px">
+              <div style="font-weight: 800">Get in touch</div>
+              <p class="muted" style="margin-top: 8px">
+                Feel free to email me or call directly. Links to GitHub are
+                below.
+              </p>
+
+              <div style="margin-top: 12px">
+                <div class="small">Email</div>
+                <div>
+                  <a href="mailto:tabdulsamad123@gmail.com"
+                    >tabdulsamad123@gmail.com</a
+                  >
+                </div>
+              </div>
+
+              <div style="margin-top: 12px">
+                <div class="small">Phone</div>
+                <div><a href="tel:+2349138712508">+234 913 871 2508</a></div>
+              </div>
+
+              <div style="margin-top: 12px">
+                <div class="small">GitHub</div>
+                <div>
+                  <a href="https://github.com/OlajuwonTA" target="_blank"
+                    >OlajuwonTA</a
+                  >
+                </div>
+              </div>
+
+              <div style="margin-top: 18px">
+                <strong>Available for:</strong>
+                <p class="muted">
+                  Internships • Freelance projects • Collaborations •
+                  Presentations
+                </p>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+          <div class="container footer-inner">
+            <div>
+              &copy; <strong>TIJANI ABDULSAMAD ADEKILEKUN</strong> · 2025 · All
+              rights reserved.
+            </div>
+            <div class="muted">Built with HTML • CSS • JavaScript • ❤️</div>
+          </div>
+        </footer>
+      </main>
+
+      <div
+        class="back-to-top"
+        id="backToTop"
+        title="Back to top"
+        aria-hidden="true"
+      >
+        ↑
+      </div>
+
+      <!-- Simple modal for contact success -->
+      <div
+        id="modal"
+        style="
+          display: none;
+          position: fixed;
+          inset: 0;
+          z-index: 2000;
+          align-items: center;
+          justify-content: center;
+        "
+      >
+        <div
+          style="background: rgba(2, 6, 23, 0.6); position: absolute; inset: 0"
+        ></div>
+        <div
+          style="
+            position: relative;
+            background: var(--card);
+            padding: 22px;
+            border-radius: 12px;
+            max-width: 420px;
+            width: 90%;
+            box-shadow: var(--shadow);
+          "
+        >
+          <div style="font-weight: 800; font-size: 18px">Message sent</div>
+          <p class="muted">
+            Thanks! I got your message — I will reply to
+            <span id="modalEmail"></span> within 48 hours.
+          </p>
+          <div style="text-align: right; margin-top: 10px">
+            <button id="closeModal" class="btn-outline">Close</button>
+          </div>
         </div>
       </div>
     </div>
 
-  </div>
+    <!-- SCRIPTS -->
+    <script>
+      /*********************************************************
+       *                   Basic UI Interactions               *
+       *********************************************************/
+      (function () {
+        const app = document.getElementById("app");
+        const themeToggle = document.getElementById("themeToggle");
+        const backToTop = document.getElementById("backToTop");
+        const contactQuick = document.getElementById("contactQuick");
+        const downloadBtn = document.getElementById("downloadBtn");
 
-  <!-- SCRIPTS -->
-  <script>
-    /*********************************************************
-     *                   Basic UI Interactions               *
-     *********************************************************/
-    (function(){
-      const app = document.getElementById('app');
-      const themeToggle = document.getElementById('themeToggle');
-      const backToTop = document.getElementById('backToTop');
-      const contactQuick = document.getElementById('contactQuick');
-      const downloadBtn = document.getElementById('downloadBtn');
+        // Load theme from localStorage
+        const storedTheme = localStorage.getItem("ta_theme") || "light";
+        app.setAttribute("data-theme", storedTheme);
+        themeToggle.textContent = storedTheme === "light" ? "Dark" : "Light";
 
-      // Load theme from localStorage
-      const storedTheme = localStorage.getItem('ta_theme') || 'light';
-      app.setAttribute('data-theme', storedTheme);
-      themeToggle.textContent = storedTheme === 'light' ? 'Dark' : 'Light';
-
-      themeToggle.addEventListener('click', () => {
-        const cur = app.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
-        app.setAttribute('data-theme', cur);
-        themeToggle.textContent = cur === 'light' ? 'Dark' : 'Light';
-        localStorage.setItem('ta_theme', cur);
-      });
-
-      // Back to top show/hide
-      window.addEventListener('scroll', () => {
-        if(window.scrollY > 400) backToTop.classList.add('show'); else backToTop.classList.remove('show');
-      });
-      backToTop.addEventListener('click', () => window.scrollTo({top:0, behavior:'smooth'}));
-
-      // Quick contact
-      contactQuick.addEventListener('click', () => {
-        document.querySelector('#contact').scrollIntoView({behavior:'smooth', block:'center'});
-      });
-
-      // Simple CV download (creates a placeholder text file)
-      downloadBtn.addEventListener('click', () => {
-        const cvText = `TIJANI ABDULSAMAD ADEKILEKUN\nUI/UX Designer • Web Developer • Python • Data Scientist\nEmail: tabdulsamad123@gmail.com\nPhone: +2349138712508\n\nProjects:\n- Al-Majeed Hospital\n- Product List with Cart\n- Links Profile\n- Coursera clone\n- Four Card Feature Section\n\n(Replace with full resume content)`;
-        const blob = new Blob([cvText], {type: 'text/plain'});
-        const url = URL.createObjectURL(blob);
-        const a = document.createElement('a');
-        a.href = url; a.download = 'Tijani_Adekilekun_CV.txt';
-        document.body.appendChild(a); a.click(); a.remove();
-        URL.revokeObjectURL(url);
-      });
-
-    })();
-
-    /*********************************************************
-     *                Typing animation (vanilla)             *
-     *********************************************************/
-    (function(){
-      const el = document.getElementById('typed');
-      const phrases = [
-        'UI/UX Designer',
-        'Web Developer (HTML • CSS • JS)',
-        'Python Programmer',
-        'Data Scientist',
-        'Graphic Designer'
-      ];
-      let i=0, j=0, current = '', isDeleting=false;
-      function step(){
-        const full = phrases[i];
-        if(!isDeleting){
-          current = full.slice(0, j+1);
-          j++;
-          el.textContent = current;
-          if(j === full.length){ setTimeout(()=> isDeleting=true, 900); }
-        } else {
-          current = full.slice(0, j-1);
-          j--;
-          el.textContent = current;
-          if(j===0){ isDeleting=false; i=(i+1)%phrases.length; }
-        }
-        setTimeout(step, isDeleting ? 70 : 100);
-      }
-      step();
-    })();
-
-    /*********************************************************
-     *           Scroll reveal & skill bar animation         *
-     *********************************************************/
-    (function(){
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if(entry.isIntersecting){
-            entry.target.classList.add('in-view');
-            observer.unobserve(entry.target);
-          }
+        themeToggle.addEventListener("click", () => {
+          const cur =
+            app.getAttribute("data-theme") === "light" ? "dark" : "light";
+          app.setAttribute("data-theme", cur);
+          themeToggle.textContent = cur === "light" ? "Dark" : "Light";
+          localStorage.setItem("ta_theme", cur);
         });
-      }, {threshold: 0.12});
 
-      // Add "reveal" effect to many sections (cards)
-      document.querySelectorAll('.about-card, .project-card, .test-card, .profile, .hero-card, .contact-form').forEach(el => {
-        el.style.transform = 'translateY(14px)';
-        el.style.opacity = '0';
-        el.style.transition = 'opacity .7s ease, transform .7s cubic-bezier(.22,.9,.2,1)';
-        observer.observe(el);
-      });
+        // Back to top show/hide
+        window.addEventListener("scroll", () => {
+          if (window.scrollY > 400) backToTop.classList.add("show");
+          else backToTop.classList.remove("show");
+        });
+        backToTop.addEventListener("click", () =>
+          window.scrollTo({ top: 0, behavior: "smooth" })
+        );
 
-      // When element receives in-view, set proper styles
-      document.addEventListener('animationFrame', ()=>{});
-      // A small helper for in-view: add observer but also set styles when class added
-      const viewObserver = new MutationObserver(mutations => {
-        mutations.forEach(m => {
-          if(m.attributeName === 'class'){
-            const t = m.target;
-            if(t.classList.contains('in-view')){
-              t.style.opacity = '1';
-              t.style.transform = 'translateY(0)';
+        // Quick contact
+        contactQuick.addEventListener("click", () => {
+          document
+            .querySelector("#contact")
+            .scrollIntoView({ behavior: "smooth", block: "center" });
+        });
+
+        // Simple CV download (creates a placeholder text file)
+        downloadBtn.addEventListener("click", () => {
+          const cvText = `TIJANI ABDULSAMAD ADEKILEKUN\nUI/UX Designer • Web Developer • Python • Data Scientist\nEmail: tabdulsamad123@gmail.com\nPhone: +2349138712508\n\nProjects:\n- Al-Majeed Hospital\n- Product List with Cart\n- Links Profile\n- Coursera clone\n- Four Card Feature Section\n\n(Replace with full resume content)`;
+          const blob = new Blob([cvText], { type: "text/plain" });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement("a");
+          a.href = url;
+          a.download = "Tijani_Adekilekun_CV.txt";
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          URL.revokeObjectURL(url);
+        });
+      })();
+
+      /*********************************************************
+       *                Typing animation (vanilla)             *
+       *********************************************************/
+      (function () {
+        const el = document.getElementById("typed");
+        const phrases = [
+          "UI/UX Designer",
+          "Web Developer (HTML • CSS • JS)",
+          "Python Programmer",
+          "Data Scientist",
+          "Graphic Designer",
+        ];
+        let i = 0,
+          j = 0,
+          current = "",
+          isDeleting = false;
+        function step() {
+          const full = phrases[i];
+          if (!isDeleting) {
+            current = full.slice(0, j + 1);
+            j++;
+            el.textContent = current;
+            if (j === full.length) {
+              setTimeout(() => (isDeleting = true), 900);
+            }
+          } else {
+            current = full.slice(0, j - 1);
+            j--;
+            el.textContent = current;
+            if (j === 0) {
+              isDeleting = false;
+              i = (i + 1) % phrases.length;
             }
           }
-        });
-      });
-      document.querySelectorAll('.about-card, .project-card, .test-card, .profile, .hero-card, .contact-form').forEach(el => viewObserver.observe(el, {attributes:true}));
+          setTimeout(step, isDeleting ? 70 : 100);
+        }
+        step();
+      })();
 
-      // Skill bar animation specifically
-      const skillObserver = new IntersectionObserver((entries) => {
-        entries.forEach(entry=>{
-          if(entry.isIntersecting){
-            entry.target.querySelectorAll('.skill-fill').forEach(fill => {
-              const pct = fill.getAttribute('data-fill') || '70%';
-              fill.style.width = pct;
+      /*********************************************************
+       *           Scroll reveal & skill bar animation         *
+       *********************************************************/
+      (function () {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("in-view");
+                observer.unobserve(entry.target);
+              }
             });
-            skillObserver.unobserve(entry.target);
-          }
+          },
+          { threshold: 0.12 }
+        );
+
+        // Add "reveal" effect to many sections (cards)
+        document
+          .querySelectorAll(
+            ".about-card, .project-card, .test-card, .profile, .hero-card, .contact-form"
+          )
+          .forEach((el) => {
+            el.style.transform = "translateY(14px)";
+            el.style.opacity = "0";
+            el.style.transition =
+              "opacity .7s ease, transform .7s cubic-bezier(.22,.9,.2,1)";
+            observer.observe(el);
+          });
+
+        // When element receives in-view, set proper styles
+        document.addEventListener("animationFrame", () => {});
+        // A small helper for in-view: add observer but also set styles when class added
+        const viewObserver = new MutationObserver((mutations) => {
+          mutations.forEach((m) => {
+            if (m.attributeName === "class") {
+              const t = m.target;
+              if (t.classList.contains("in-view")) {
+                t.style.opacity = "1";
+                t.style.transform = "translateY(0)";
+              }
+            }
+          });
         });
-      }, {threshold: 0.2});
-      document.querySelectorAll('#about .about-card').forEach(el => skillObserver.observe(el));
-    })();
+        document
+          .querySelectorAll(
+            ".about-card, .project-card, .test-card, .profile, .hero-card, .contact-form"
+          )
+          .forEach((el) => viewObserver.observe(el, { attributes: true }));
 
-    /*********************************************************
-     *                 Project filtering                     *
-     *********************************************************/
-    (function(){
-      const filters = document.querySelectorAll('.filter-btn');
-      const cards = document.querySelectorAll('.project-card');
+        // Skill bar animation specifically
+        const skillObserver = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.querySelectorAll(".skill-fill").forEach((fill) => {
+                  const pct = fill.getAttribute("data-fill") || "70%";
+                  fill.style.width = pct;
+                });
+                skillObserver.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.2 }
+        );
+        document
+          .querySelectorAll("#about .about-card")
+          .forEach((el) => skillObserver.observe(el));
+      })();
 
-      filters.forEach(f => f.addEventListener('click', () => {
-        filters.forEach(x => x.classList.remove('active'));
-        f.classList.add('active');
-        const tag = f.getAttribute('data-filter');
-        cards.forEach(c => {
-          const tags = c.getAttribute('data-tags') || '';
-          if(tag === 'all' || tags.includes(tag)) {
-            c.style.display = '';
-            c.style.opacity = '1';
-            c.style.transform = 'translateY(0)';
-          } else {
-            c.style.display = 'none';
-            c.style.opacity = '0';
-            c.style.transform = 'translateY(8px)';
-          }
-        });
-      }));
-    })();
+      /*********************************************************
+       *                 Project filtering                     *
+       *********************************************************/
+      (function () {
+        const filters = document.querySelectorAll(".filter-btn");
+        const cards = document.querySelectorAll(".project-card");
 
-    /*********************************************************
-     *               Contact form validation                 *
-     *********************************************************/
-    (function(){
-      const form = document.getElementById('contactForm');
-      const modal = document.getElementById('modal');
-      const closeModal = document.getElementById('closeModal');
-      const modalEmail = document.getElementById('modalEmail');
+        filters.forEach((f) =>
+          f.addEventListener("click", () => {
+            filters.forEach((x) => x.classList.remove("active"));
+            f.classList.add("active");
+            const tag = f.getAttribute("data-filter");
+            cards.forEach((c) => {
+              const tags = c.getAttribute("data-tags") || "";
+              if (tag === "all" || tags.includes(tag)) {
+                c.style.display = "";
+                c.style.opacity = "1";
+                c.style.transform = "translateY(0)";
+              } else {
+                c.style.display = "none";
+                c.style.opacity = "0";
+                c.style.transform = "translateY(8px)";
+              }
+            });
+          })
+        );
+      })();
 
-      form.addEventListener('submit', (e) => {
-        e.preventDefault();
-        const name = document.getElementById('name');
-        const email = document.getElementById('email');
-        const message = document.getElementById('message');
+      /*********************************************************
+       *               Contact form validation                 *
+       *********************************************************/
+      (function () {
+        const form = document.getElementById("contactForm");
+        const modal = document.getElementById("modal");
+        const closeModal = document.getElementById("closeModal");
+        const modalEmail = document.getElementById("modalEmail");
 
-        // small validations
-        if(!name.value.trim() || !email.value.trim() || !message.value.trim()){
-          alert('Please fill out all fields before sending.');
-          return;
-        }
-        if(!/^\S+@\S+\.\S+$/.test(email.value)){
-          alert('Please enter a valid email address.');
-          return;
-        }
-
-        // simulate sending (in real use you'd POST to a server)
-        modalEmail.textContent = email.value;
-        modal.style.display = 'flex';
-      });
-
-      closeModal.addEventListener('click', () => {
-        document.getElementById('modal').style.display = 'none';
-        document.getElementById('contactForm').reset();
-      });
-
-      // allow closing modal by clicking outside content
-      document.getElementById('modal').addEventListener('click', (e) => {
-        if(e.target === document.getElementById('modal')){
-          closeModal.click();
-        }
-      });
-    })();
-
-    /*********************************************************
-     *            Accessibility: smooth keyboard nav          *
-     *********************************************************/
-    (function(){
-      // allow keyboard focus to show outline only when using keyboard (not mouse)
-      function handleFirstTab(e) {
-        if (e.key === 'Tab') {
-          document.body.classList.add('show-focus');
-          window.removeEventListener('keydown', handleFirstTab);
-        }
-      }
-      window.addEventListener('keydown', handleFirstTab);
-    })();
-
-    /*********************************************************
-     *              Small progressive enhancements           *
-     *********************************************************/
-    (function(){
-      // open anchor smooth
-      document.querySelectorAll('a[href^="#"]').forEach(a=>{
-        a.addEventListener('click', (e)=>{
+        form.addEventListener("submit", (e) => {
           e.preventDefault();
-          const id = a.getAttribute('href').slice(1);
-          const el = document.getElementById(id);
-          if(el) el.scrollIntoView({behavior:'smooth', block:'center'});
-        });
-      });
-    })();
+          const name = document.getElementById("name");
+          const email = document.getElementById("email");
+          const message = document.getElementById("message");
 
-  </script>
-</body>
+          // small validations
+          if (
+            !name.value.trim() ||
+            !email.value.trim() ||
+            !message.value.trim()
+          ) {
+            alert("Please fill out all fields before sending.");
+            return;
+          }
+          if (!/^\S+@\S+\.\S+$/.test(email.value)) {
+            alert("Please enter a valid email address.");
+            return;
+          }
+
+          // simulate sending (in real use you'd POST to a server)
+          modalEmail.textContent = email.value;
+          modal.style.display = "flex";
+        });
+
+        closeModal.addEventListener("click", () => {
+          document.getElementById("modal").style.display = "none";
+          document.getElementById("contactForm").reset();
+        });
+
+        // allow closing modal by clicking outside content
+        document.getElementById("modal").addEventListener("click", (e) => {
+          if (e.target === document.getElementById("modal")) {
+            closeModal.click();
+          }
+        });
+      })();
+
+      /*********************************************************
+       *            Accessibility: smooth keyboard nav          *
+       *********************************************************/
+      (function () {
+        // allow keyboard focus to show outline only when using keyboard (not mouse)
+        function handleFirstTab(e) {
+          if (e.key === "Tab") {
+            document.body.classList.add("show-focus");
+            window.removeEventListener("keydown", handleFirstTab);
+          }
+        }
+        window.addEventListener("keydown", handleFirstTab);
+      })();
+
+      /*********************************************************
+       *              Small progressive enhancements           *
+       *********************************************************/
+      (function () {
+        // open anchor smooth
+        document.querySelectorAll('a[href^="#"]').forEach((a) => {
+          a.addEventListener("click", (e) => {
+            e.preventDefault();
+            const id = a.getAttribute("href").slice(1);
+            const el = document.getElementById(id);
+            if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+          });
+        });
+      })();
+    </script>
+  </body>
 </html>
